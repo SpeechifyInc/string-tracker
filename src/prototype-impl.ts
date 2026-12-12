@@ -1,4 +1,4 @@
-import { createStringTracker, FullPosition, StringTracker } from '.'
+import { createStringTracker, FullPosition, StringTracker } from './index.js'
 import {
   getChange,
   getChangeLength,
@@ -18,7 +18,7 @@ import {
   toIntegerOrInfinity,
   toLength,
   toUint32,
-} from './helpers'
+} from './helpers.js'
 
 const replaceUtilsRegex = /(\$\$)|(\$\d{1,2})|(\$')|(\$`)|(\$&)/
 /**

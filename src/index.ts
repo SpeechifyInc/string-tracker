@@ -38,7 +38,7 @@ import {
   sliceChange,
   splitChunk,
   throwIfNotStringTracker,
-} from './helpers'
+} from './helpers.js'
 import {
   split,
   substring,
@@ -53,7 +53,7 @@ import {
   repeat,
   slice,
   concat,
-} from './prototype-impl'
+} from './prototype-impl.js'
 import type { CustomInspectFunction } from 'node:util'
 
 const CustomInspectSymbol = Symbol.for('nodejs.util.inspect.custom')

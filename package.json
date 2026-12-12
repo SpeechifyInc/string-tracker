@@ -21,6 +21,7 @@
   "scripts": {
     "build": "rm -rf dist && tsc -p tsconfig.cjs.json && tsc -p tsconfig.mjs.json && ./fix-up.sh",
     "fuzz": "esbuild --format=esm --bundle --target=node12 --platform=node --external:chalk --outfile=.cache/fuzzer.mjs tests/fuzzer/main.ts && node .cache/fuzzer.mjs",
+    "pretest": "npm run build && node tests/package-exports.mjs",
     "test": "jest",
     "test-watch": "jest --watch",
     "prepublish": "npm run build"

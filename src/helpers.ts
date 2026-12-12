@@ -7,7 +7,7 @@ import {
   StringOp,
   StringTracker,
   StringTrackerSymbol,
-} from '.'
+} from './index.js'
 
 export const CHUNK_SIZE = 64
 
